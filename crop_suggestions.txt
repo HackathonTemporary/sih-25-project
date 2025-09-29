@@ -1,0 +1,104 @@
+**Maize**
+1. Suitable soils: Alluvial Soil, Sandy Soil, Laterite Soil — matches your reported soil: Laterite Soil.
+2. Season fit: commonly grown in kharif, summer; chosen season: summer.
+3. Climate fit: avg temp 27.81°C, rainfall ~1050.1 mm — this supports healthy growth for Maize.
+4. Economic snapshot: approx input cost ≈ ₹12,000 per acre. Market: ₹20/kg. Estimated profit range: ₹8,000 — ₹36,000.
+5. Practical tips summary:
+
+1. Perform soil test before planting
+2. Adopt recommended high-yielding variety
+3. Timely irrigation and drainage management
+4. Integrated pest and disease management
+5. Balanced NPK fertilization and micronutrients
+6. Harvest at correct maturity and follow local market timing
+7. Maintain post-harvest handling to reduce losses
+
+**Banana**
+1. Suitable soils: Alluvial Soil, Laterite Soil — matches your reported soil: Laterite Soil.
+2. Season fit: commonly grown in kharif, rabi, summer; chosen season: summer.
+3. Climate fit: avg temp 27.81°C, rainfall ~1050.1 mm — this supports healthy growth for Banana.
+4. Economic snapshot: approx input cost ≈ ₹35,000 per acre. Market: ₹6–12/kg. Estimated profit range: ₹20,000 — ₹84,000.
+5. Practical tips summary:
+
+1. Perform soil test before planting
+2. Adopt recommended high-yielding variety
+3. Timely irrigation and drainage management
+4. Integrated pest and disease management
+5. Balanced NPK fertilization and micronutrients
+6. Harvest at correct maturity and follow local market timing
+7. Maintain post-harvest handling to reduce losses
+
+**Groundnut**
+1. Suitable soils: Sandy Soil, Laterite Soil — matches your reported soil: Laterite Soil.
+2. Season fit: commonly grown in kharif, summer; chosen season: summer.
+3. Climate fit: avg temp 27.81°C, rainfall ~1050.1 mm — this supports healthy growth for Groundnut.
+4. Economic snapshot: approx input cost ≈ ₹10,000 per acre. Market: ₹80–120/quintal. Estimated profit range: ₹6,400 — ₹30,000.
+5. Practical tips summary:
+
+1. Perform soil test before planting
+2. Adopt recommended high-yielding variety
+3. Timely irrigation and drainage management
+4. Integrated pest and disease management
+5. Balanced NPK fertilization and micronutrients
+6. Harvest at correct maturity and follow local market timing
+7. Maintain post-harvest handling to reduce losses
+
+**Rice**
+1. Suitable soils: Alluvial Soil, Coastal Alluvial Soil, Riverine Alluvial Soil, Laterite Soil — matches your reported soil: Laterite Soil.
+2. Season fit: commonly grown in kharif, rabi; chosen season: summer.
+3. Climate fit: avg temp 27.81°C, rainfall ~1050.1 mm — this supports healthy growth for Rice.
+4. Economic snapshot: approx input cost ≈ ₹20,000 per acre. Market: ₹25/kg. Estimated profit range: ₹12,000 — ₹48,000.
+5. Practical tips summary:
+
+1. Perform soil test before planting
+2. Adopt recommended high-yielding variety
+3. Timely irrigation and drainage management
+4. Integrated pest and disease management
+5. Balanced NPK fertilization and micronutrients
+6. Harvest at correct maturity and follow local market timing
+7. Maintain post-harvest handling to reduce losses
+
+**Black Pepper**
+1. Suitable soils: Hill Soil, Forest Soil, Laterite Soil — matches your reported soil: Laterite Soil.
+2. Season fit: commonly grown in kharif, rabi; chosen season: summer.
+3. Climate fit: avg temp 27.81°C, rainfall ~1050.1 mm — this supports healthy growth for Black Pepper.
+4. Economic snapshot: approx input cost ≈ ₹15,000 per acre. Market: ₹400–600/kg. Estimated profit range: ₹16,000 — ₹144,000.
+5. Practical tips summary:
+
+1. Perform soil test before planting
+2. Adopt recommended high-yielding variety
+3. Timely irrigation and drainage management
+4. Integrated pest and disease management
+5. Balanced NPK fertilization and micronutrients
+6. Harvest at correct maturity and follow local market timing
+7. Maintain post-harvest handling to reduce losses
+
+**Sugarcane**
+1. Suitable soils: Alluvial Soil, Riverine Alluvial Soil — matches your reported soil: Laterite Soil.
+2. Season fit: commonly grown in kharif; chosen season: summer.
+3. Climate fit: avg temp 27.81°C, rainfall ~1050.1 mm — this supports healthy growth for Sugarcane.
+4. Economic snapshot: approx input cost ≈ ₹40,000 per acre. Market: ₹30–35/quintal. Estimated profit range: ₹24,000 — ₹108,000.
+5. Practical tips summary:
+
+1. Perform soil test before planting
+2. Adopt recommended high-yielding variety
+3. Timely irrigation and drainage management
+4. Integrated pest and disease management
+5. Balanced NPK fertilization and micronutrients
+6. Harvest at correct maturity and follow local market timing
+7. Maintain post-harvest handling to reduce losses
+
+**Coconut**
+1. Suitable soils: Coastal Alluvial Soil, Sandy Soil — matches your reported soil: Laterite Soil.
+2. Season fit: commonly grown in kharif, rabi; chosen season: summer.
+3. Climate fit: avg temp 27.81°C, rainfall ~1050.1 mm — this supports healthy growth for Coconut.
+4. Economic snapshot: approx input cost ≈ ₹30,000 per acre. Market: ₹10/kg (copra eq.). Estimated profit range: ₹16,000 — ₹72,000.
+5. Practical tips summary:
+
+1. Perform soil test before planting
+2. Adopt recommended high-yielding variety
+3. Timely irrigation and drainage management
+4. Integrated pest and disease management
+5. Balanced NPK fertilization and micronutrients
+6. Harvest at correct maturity and follow local market timing
+7. Maintain post-harvest handling to reduce losses
